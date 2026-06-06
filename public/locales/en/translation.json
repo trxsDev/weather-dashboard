@@ -1,0 +1,58 @@
+{
+  "title": "Weather Dashboard",
+  "currentTime": "Current Time",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+  "showWeather": "Show Weather Data",
+  "useCurrentLocation": "Use Current Location (GPS)",
+  "dragInfo": "* You can drag the marker on the map to change location",
+  "errorEnterCoords": "Please enter both latitude and longitude",
+  "errorFetch": "An error occurred while fetching weather data. Please try again.",
+  "errorGeolocation": "Could not access your GPS location. Please check location permissions.",
+  "language": "Language",
+
+  "cards": {
+    "weather": {
+      "title": "Weather",
+      "main": "Main Weather",
+      "description": "Description",
+      "id": "Weather ID",
+      "icon": "Icon"
+    },
+    "temperature": {
+      "title": "Temperature",
+      "current": "Current Temp",
+      "feelsLike": "Feels Like",
+      "min": "Min Temp",
+      "max": "Max Temp"
+    },
+    "humidityPressure": {
+      "title": "Humidity & Pressure",
+      "humidity": "Humidity",
+      "pressure": "Pressure",
+      "seaLevel": "Sea Level Pressure",
+      "groundLevel": "Ground Level Pressure"
+    },
+    "windVisibility": {
+      "title": "Wind & Visibility",
+      "windSpeed": "Wind Speed",
+      "windDirection": "Wind Direction",
+      "clouds": "Cloudiness",
+      "visibility": "Visibility"
+    },
+    "sunTimes": {
+      "title": "Sun Times",
+      "sunrise": "Sunrise",
+      "sunset": "Sunset",
+      "updateTime": "Last Update",
+      "timezone": "Timezone"
+    },
+    "location": {
+      "title": "Location",
+      "place": "Location Name",
+      "country": "Country",
+      "latitude": "Latitude",
+      "longitude": "Longitude"
+    }
+  }
+}
