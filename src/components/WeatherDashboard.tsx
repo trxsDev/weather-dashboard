@@ -417,7 +417,7 @@ export default function WeatherDashboard({ locale }: WeatherDashboardProps) {
   // Fetch weather data from OpenWeatherMap API
   const fetchWeather = async (targetLat: number, targetLon: number) => {
     updateUrlParams(targetLat, targetLon);
-    const apiKey = process.env.NEXT_PUBLIC_OPENWEATHER_API_KEY || 'e115c3e3db18f630e6bff0f1b4bb19ab';
+    const apiKey = process.env.NEXT_PUBLIC_OPENWEATHER_API_KEY;
     setLoading(true);
     try {
       const response = await fetch(
@@ -504,7 +504,7 @@ export default function WeatherDashboard({ locale }: WeatherDashboardProps) {
     const nextLocale = locale === 'th' ? 'en' : 'th';
     const segments = pathname.split('/');
     segments[1] = nextLocale;
-    
+
     // Preserve URL search parameters (like ?lat=13.8374&lon=100.6295)
     const searchParams = window.location.search;
     router.push(segments.join('/') + searchParams);
